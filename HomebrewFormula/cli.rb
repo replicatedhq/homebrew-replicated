@@ -5,11 +5,11 @@
 class Cli < Formula
   desc "Package Replicated applications and manage releases, channels, customers and entitlements using a command-line interface."
   homepage "https://docs.replicated.com/reference/replicated-cli-installing"
-  version "0.129.16"
+  version "0.130.0"
 
   on_macos do
-    url "https://github.com/replicatedhq/replicated/releases/download/v0.129.16/replicated_0.129.16_darwin_all.tar.gz"
-    sha256 "78e7c86ec1d78740cd2e0fabfc92944f101aac0b2b90ea93c36a2d3a8185bcc2"
+    url "https://github.com/replicatedhq/replicated/releases/download/v0.130.0/replicated_0.130.0_darwin_all.tar.gz"
+    sha256 "bd120cf090e80fbd0f359d017a7e1e278d75ae2fb1c28170d5ca97ca9090ac39"
 
     define_method(:install) do
       bin.install "replicated"
@@ -18,15 +18,15 @@ class Cli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/replicatedhq/replicated/releases/download/v0.129.16/replicated_0.129.16_linux_amd64.tar.gz"
-      sha256 "3af738be1ee5e41b9e014399459348c217b38f152cde15ebe0c35ba3c180fd46"
+      url "https://github.com/replicatedhq/replicated/releases/download/v0.130.0/replicated_0.130.0_linux_amd64.tar.gz"
+      sha256 "f33df82cfad432165933c1a1ac0c14fba21659e6f31ce449bdc7c4b791dc6c27"
       define_method(:install) do
         bin.install "replicated"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/replicatedhq/replicated/releases/download/v0.129.16/replicated_0.129.16_linux_arm64.tar.gz"
-      sha256 "422317c648f419f0bbb8206a24bad976cd11777e9ec92394ed54436d62311cad"
+      url "https://github.com/replicatedhq/replicated/releases/download/v0.130.0/replicated_0.130.0_linux_arm64.tar.gz"
+      sha256 "697041971d123ae32affca4a77688ac43604e60cdc8617e36b6f1fa3ee071bc0"
       define_method(:install) do
         bin.install "replicated"
       end
