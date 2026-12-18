@@ -5,11 +5,11 @@
 class Preflight < Formula
   desc "A preflight checker and conformance test for Kubernetes clusters."
   homepage "https://docs.replicated.com/reference/preflight-overview/"
-  version "0.134.5"
+  version "0.135.0"
 
   on_macos do
-    url "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.5/preflight_darwin_all.tar.gz"
-    sha256 "1fdb1de7fdb51710a42196125cb810ae29e7d116a6904cf0a4b9f3feae0d368f"
+    url "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.0/preflight_darwin_all.tar.gz"
+    sha256 "251e23a7a4db6475d162b1db008c824d288364d86d45b0a5e08a5ad00b6bf8eb"
 
     def install
       bin.install "preflight"
@@ -18,22 +18,22 @@ class Preflight < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.5/preflight_linux_amd64.tar.gz"
-      sha256 "e89364aa682dbf0823c4c069a60dfe99c333c52661694534167a823208529449"
+      url "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.0/preflight_linux_amd64.tar.gz"
+      sha256 "2d7f8772a1e92a888c9b81bf5b7b7fdf6d6b52e2678bdd42c8fdb90cb9b07e4c"
       def install
         bin.install "preflight"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.5/preflight_linux_arm.tar.gz"
-      sha256 "3bc484ba96dac2bfaf840bfec4710ef02945e58dd8774e1336150b350a93b208"
+      url "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.0/preflight_linux_arm.tar.gz"
+      sha256 "16face1c459c1d4d4e32e0ae516870b77a98369138f54c70f887b82c9c5f445c"
       def install
         bin.install "preflight"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/replicatedhq/troubleshoot/releases/download/v0.134.5/preflight_linux_arm64.tar.gz"
-      sha256 "8bc7c3c66b7548c0bbec9bc4cd0a8d2e2b76917cc391dfd64644b27c2c923e36"
+      url "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.0/preflight_linux_arm64.tar.gz"
+      sha256 "5e8319f0e13ab9d9836034de38f37cfe885bbb4811c4ece6a1614a3ab83c6c98"
       def install
         bin.install "preflight"
       end
