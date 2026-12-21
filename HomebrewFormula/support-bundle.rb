@@ -5,11 +5,11 @@
 class SupportBundle < Formula
   desc "Collect and redact support bundles for Kubernetes clusters."
   homepage "https://docs.replicated.com/reference/support-bundle-overview/"
-  version "0.135.0"
+  version "0.135.1"
 
   on_macos do
-    url "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.0/support-bundle_darwin_all.tar.gz"
-    sha256 "4b5beab8f3bb3b01823db75956b6623b84b76c00aa1e569567c3940742808d6f"
+    url "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.1/support-bundle_darwin_all.tar.gz"
+    sha256 "1dabd2145b5e7179fea69bf7bb1e690e43f01cd319b2b53bbeab88683381bfc2"
 
     def install
       bin.install "support-bundle"
@@ -18,22 +18,22 @@ class SupportBundle < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.0/support-bundle_linux_amd64.tar.gz"
-      sha256 "f10d28249a3b637110e1b513b0aa7068cd21ea4ec2f5c62cf81da53c203b3be8"
+      url "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.1/support-bundle_linux_amd64.tar.gz"
+      sha256 "09d6bcb2c6cfecce280031b5a6209263f52bba18c0767029d5757879e9f7aa3a"
       def install
         bin.install "support-bundle"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.0/support-bundle_linux_arm.tar.gz"
-      sha256 "a1e872dd9fb872fe73f0d1a1f7e3f99f8182f27ed3fd5885e0f2d8f956560918"
+      url "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.1/support-bundle_linux_arm.tar.gz"
+      sha256 "68cf8bfc892e1ddb0a72b939130e2136ca462ef1b4efb95936c11b368e406f96"
       def install
         bin.install "support-bundle"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.0/support-bundle_linux_arm64.tar.gz"
-      sha256 "24970970fd41eed943d664c8492b7ac39574b70a5bdaf10223507d631fbd58cc"
+      url "https://github.com/replicatedhq/troubleshoot/releases/download/v0.135.1/support-bundle_linux_arm64.tar.gz"
+      sha256 "d6e6f6e07b72796b777128569ef3a53c7c7ff68e64f2f3e7217cc3ea616b596d"
       def install
         bin.install "support-bundle"
       end
